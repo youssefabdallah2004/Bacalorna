@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الكورسات | خطوة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=Tajawal:wght@400;500;700&family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;700&family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">Kh</span>
+      <span data-lang="ar">خطوة</span><span data-lang="en">Khotwa</span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html"><span data-lang="ar">الرئيسية</span><span data-lang="en">Home</span></a></li>
+      <li><a href="courses.html" class="active"><span data-lang="ar">الكورسات</span><span data-lang="en">Courses</span></a></li>
+      <li><a href="videos.html"><span data-lang="ar">الفيديوهات</span><span data-lang="en">Videos</span></a></li>
+      <li><a href="contact.html"><span data-lang="ar">تواصل معانا</span><span data-lang="en">Contact</span></a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="lang-toggle">EN / English</button>
+      <a href="videos.html" class="btn btn-primary"><span data-lang="ar">شاهد الفيديوهات</span><span data-lang="en">Watch videos</span></a>
+      <button class="menu-btn" aria-label="menu">☰</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" style="padding-block:48px 0;">
+  <div class="container">
+    <span class="eyebrow"><span data-lang="ar">كل الكورسات</span><span data-lang="en">All courses</span></span>
+    <h1 style="font-size:clamp(1.8rem,3vw,2.6rem);"><span data-lang="ar">اختار الدرس اللي محتاجه</span><span data-lang="en">Pick the lesson you need</span></h1>
+    <p class="lede"><span data-lang="ar">الكورسات مقسمة حسب المسار، وكل كورس فيه فيديو الشرح ورقم الدرس في المنهج.</span><span data-lang="en">Courses are grouped by track — each one links to its explanation video and curriculum lesson number.</span></p>
+  </div>
+</header>
+
+<section class="section" style="padding-block-start:32px;">
+  <div class="container">
+    <div class="filter-bar">
+      <button class="filter-chip active" data-filter="all"><span data-lang="ar">الكل</span><span data-lang="en">All</span></button>
+      <button class="filter-chip" data-filter="code"><span data-lang="ar">برمجة</span><span data-lang="en">Programming</span></button>
+      <button class="filter-chip" data-filter="acc"><span data-lang="ar">محاسبة</span><span data-lang="en">Accounting</span></button>
+    </div>
+
+    <div class="course-grid">
+
+      <div class="course-card" data-track="code">
+        <div class="course-thumb code">01</div>
+        <div class="course-body">
+          <div class="course-meta"><span data-lang="ar">برمجة</span><span data-lang="en">Programming</span><span>· 18 <span data-lang="ar">دقيقة</span><span data-lang="en">min</span></span></div>
+          <h4><span data-lang="ar">مقدمة في البرمجة والمتغيرات</span><span data-lang="en">Intro to programming &amp; variables</span></h4>
+          <p><span data-lang="ar">إيه هي البرمجة، وإزاي تتعامل مع المتغيرات في بايثون.</span><span data-lang="en">What programming is, and how to work with variables in Python.</span></p>
+          <a href="videos.html" class="btn btn-ghost"><span data-lang="ar">شاهد الدرس</span><span data-lang="en">Watch lesson</span></a>
+        </div>
+      </div>
+
+      <div class="course-card" data-track="code">
+        <div class="course-thumb code">02</div>
+        <div class="course-body">
+          <div class="course-meta"><span data-lang="ar">برمجة</span><span data-lang="en">Programming</span><span>· 22 <span data-lang="ar">دقيقة</span><span data-lang="en">min</span></span></div>
+          <h4><span data-lang="ar">الشروط (if / else)</span><span data-lang="en">Conditionals (if / else)</span></h4>
+          <p><span data-lang="ar">إزاي تخلي البرنامج ياخد قرارات مختلفة حسب الشرط.</span><span data-lang="en">How to make your program branch based on conditions.</span></p>
+          <a href="videos.html" class="btn btn-ghost"><span data-lang="ar">شاهد الدرس</span><span data-lang="en">Watch lesson</span></a>
+        </div>
+      </div>
+
+      <div class="course-card" data-track="code">
+        <div class="course-thumb code">03</div>
+        <div class="course-body">
+          <div class="course-meta"><span data-lang="ar">برمجة</span><span data-lang="en">Programming</span><span>· 25 <span data-lang="ar">دقيقة</span><span data-lang="en">min</span></span></div>
+          <h4><span data-lang="ar">الحلقات التكرارية (Loops)</span><span data-lang="en">Loops</span></h4>
+          <p><span data-lang="ar">for وwhile وأشهر أخطاء الطلبة فيهم.</span><span data-lang="en">for and while loops, and the most common student mistakes.</span></p>
+          <a href="videos.html" class="btn btn-ghost"><span data-lang="ar">شاهد الدرس</span><span data-lang="en">Watch lesson</span></a>
+        </div>
+      </div>
+
+      <div class="course-card" data-track="acc">
+        <div class="course-thumb acc">01</div>
+        <div class="course-body">
+          <div class="course-meta"><span data-lang="ar">محاسبة</span><span data-lang="en">Accounting</span><span>· 20 <span data-lang="ar">دقيقة</span><span data-lang="en">min</span></span></div>
+          <h4><span data-lang="ar">مقدمة في المحاسبة المالية</span><span data-lang="en">Intro to financial accounting</span></h4>
+          <p><span data-lang="ar">إيه هي المحاسبة، ومعادلة الميزانية الأساسية.</span><span data-lang="en">What accounting is, and the basic balance sheet equation.</span></p>
+          <a href="videos.html" class="btn btn-ghost"><span data-lang="ar">شاهد الدرس</span><span data-lang="en">Watch lesson</span></a>
+        </div>
+      </div>
+
+      <div class="course-card" data-track="acc">
+        <div class="course-thumb acc">02</div>
+        <div class="course-body">
+          <div class="course-meta"><span data-lang="ar">محاسبة</span><span data-lang="en">Accounting</span><span>· 24 <span data-lang="ar">دقيقة</span><span data-lang="en">min</span></span></div>
+          <h4><span data-lang="ar">القيد المزدوج</span><span data-lang="en">Double-entry bookkeeping</span></h4>
+          <p><span data-lang="ar">قاعدة المدين والدائن بأمثلة عملية.</span><span data-lang="en">Debit and credit rules with worked examples.</span></p>
+          <a href="videos.html" class="btn btn-ghost"><span data-lang="ar">شاهد الدرس</span><span data-lang="en">Watch lesson</span></a>
+        </div>
+      </div>
+
+      <div class="course-card" data-track="acc">
+        <div class="course-thumb acc">03</div>
+        <div class="course-body">
+          <div class="course-meta"><span data-lang="ar">محاسبة</span><span data-lang="en">Accounting</span><span>· 19 <span data-lang="ar">دقيقة</span><span data-lang="en">min</span></span></div>
+          <h4><span data-lang="ar">ميزان المراجعة</span><span data-lang="en">Trial balance</span></h4>
+          <p><span data-lang="ar">إزاي تتأكد إن دفاترك متوازنة قبل قفل الحسابات.</span><span data-lang="en">How to check your books balance before closing accounts.</span></p>
+          <a href="videos.html" class="btn btn-ghost"><span data-lang="ar">شاهد الدرس</span><span data-lang="en">Watch lesson</span></a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <div class="footer-bottom">
+      <span data-lang="ar">© 2026 خطوة. كل الحقوق محفوظة.</span>
+      <span data-lang="en">© 2026 Khotwa. All rights reserved.</span>
+      <a href="index.html"><span data-lang="ar">الرئيسية</span><span data-lang="en">Home</span></a>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
